@@ -1,0 +1,17 @@
+{
+ "name": "dgen_dit",
+ "group": "GEN2",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "classes recognisable",
+ "metric": "top-5 hit",
+ "value": 1.0,
+ "chance": 0.005,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.017,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-15 07:26",
+ "notes": "facebook/DiT-XL-2-256"
+}
